@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html>
     <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+    $("document").ready(
+        () => {
+            $(".hamburger").click(() => $(".header").slideToggle());
+            $(".closex").click(() => $(".header").fadeOut());
+        }
+    )
+</script>
          <title>
             Millie Estes's Portfolio 
         </title>
@@ -11,10 +21,9 @@
         <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
     <body>
-        <header>
        <div class="header">
         <a href="/">
-        <img src="../assets/LogoWhite.png" class="logo">
+        <img src="../assets/Logo.png" class="logo">
         </a>
             <p>
                 <a href="/">
@@ -33,21 +42,52 @@
                     Editorial 
                 </a>
             </p>
-        </header>
+        <div class="closex">&#x2715;</div>
         </div>
+        <div class="hamburger">&#9776;</div>
              <!--Title-->
-        <div>
-            <p class="title">
-                Branding
+         <div class="hero2">
+             <img src="../assets/hero-img.png" class="hero-image">
+         <div class="hero-text3">
+             <p class="title">
+                BRANDING
             </p>
-            </div>
-            <div>
-            <p class="subtitle">
+             <p class="subtitle2">
                 Giving brands a personality.
             </p>
-            </br>
-            <img src="../assets/hero-imagesmall.png" class="pageimg">
-         </div>
+        </div>
+        </div>
+        <div>
+            <p class="project">
+                    Thneed
+            </p>
+            <p class="psubtitle">
+                    Brand Identity & Packaging
+            </p>
+            <p class="pdescription">
+                A fictional Thneed company inspired by The Lorax, bringing Dr. Seuss’s whimsical world to life through playful branding, bold typography, and creative packaging design. The project explores how a fictional product can become a recognizable brand through a cohesive visual identity.
+<br/>Tools: Adobe Illustrator, Adobe Photoshop   
+                <div class="image-row">
+            </p>
+             <img src="../assets/thneed.png" class="img3">
+             <img src="../assets/N.png" class="img3">
+        </div>
+        <p class="image-description"> Logo with Slogan and Secondary Logo</p>
+             <div class="image-row">
+                <img src="../assets/thneedside.png" class="img2">
+                <img src="../assets/ThneedMain.png" class="img2">
+        </div>     
+        <p class="image-description"> Packaging Front View</p>
+        <div class="image-row">  
+                <img src="../assets/thneedfront.png" class="img3">
+                <img src="../assets/ThneedBack.png" class="img3">
+        </div>
+        <p class="image-description"> Packaging Front and Back </p>
+         <div class="image-row">  
+                <img src="../assets/thneedtop.png" class="img2">
+                <img src="../assets/thneedb.png" class="img2">
+        </div>
+        <p class="image-description"> Packaging Top and Bottom </p>
         <div>
             <p class="project">
                     Triboflux
@@ -56,12 +96,19 @@
                     Brand Identity & Visual System
             </p>
             <p class="pdescription">
-                A collaborative branding project developed with one partner for TriboFlux, a bike lubricant company. We created the logo, social media graphics, and business cards to establish a cohesive visual identity for the brand.                </h4>
-            </p>
+A collaborative branding project developed with one partner for TriboFlux, a bike lubricant company. We created the logo, social media graphics, and business cards to establish a cohesive visual identity for the brand.
+<br/>Tools: Adobe Illustrator, Adobe InDesign, Adobe Photoshop            
+</p>
+            <div class="image-row">
              <img src="../assets/TribofluxWordSticker.png" class="img">
             <img src="../assets/TribofluxDropSticker.png" class="img">
-             <img src="../assets/BusinessCardScaled.png" class="img">
-            <img src="../assets/PostcardsScaled.png" class="img">
+            </div>
+            <p class="image-description"> Logo and Secondary Logo</p>
+            <div class="image-row">
+             <img src="../assets/BusinessCard.png" class="img">
+            <img src="../assets/PostcardsHand.png" class="img">
+            </div>
+            <p class="image-description"> Business Card and Application Cards </p>
         </div>
         <div>
             <p class="project">
@@ -71,11 +118,25 @@
                     Brand Identity & Merchandise
             </p>
             <p class="pdescription">
-                A branding project developed for NI Howdy, including a logo, banner, and merchandise designs. The project focused on creating a fun and recognizable identity that could carry across different applications.                </h4>
-            </p>
-             <img src="../assets/NiHowdyScaled.png" class="nihowdy">
-             <img src="../assets/NiHowdyCatScaled.png" class="img">
+A branding project developed for Ni-Howdy, including a logo, banner, and merchandise designs. The project focused on creating a fun and recognizable identity that could carry across different applications.
+<br/>Tools: Canva, Adobe Illustrator, Adobe Photoshop           
+ <div class="image-row">
+             <img src="../assets/NiHowdy.png" class="img4">
+             <img src="../assets/Cat.png" class="img">
+            </div>
+            <p class="image-description"> Logo and Secondary Logo</p>
         </div>
+       <div class="image-row">
+             <img src="../assets/Coaster.png" class="img">
+             <img src="../assets/Chopstick.png" class="img">
+            </div>
+            <p class="image-description"> Coaster and Chopsticks </p>
+        </div>
+    <div class="image-row">
+             <img src="../assets/shirt.png" class="img2">
+             <img src="../assets/banner.png" class="img2">
+            </div>
+             <p class="image-description"> T-Shirt Front and Back, Hand Painted Banner </p>
          <div>
             <p class="project">
                     Designs by Mill
@@ -84,24 +145,20 @@
                     Brand Identity & Event Design
             </p>
             <p class="pdescription">
-                My personal design business focused on custom event graphics, banners, invitations, and artwork. I developed the brand identity and create custom designs that bring each client's ideas to life.                </h4>
-            </p>
-            <p class="pdescription">
-                Check out my
-                <a class="instagram"
-                href="https://www.instagram.com/designs.by.mill?utm_source=ig_web_button_share_sheet&igsi=ZDNlZDc0MzIxNw=="
-                target="_blank"
-                rel="noopener noreferrer"
-                >
-                    Instagram!
-                </a>
-            </p>
-             <img src="../assets/DesignsbyMillScaled.png" class="img">
+My personal design business focused on custom event graphics, banners, invitations, and artwork. I developed the brand identity and create custom designs that bring each client's ideas to life. 
+<br/>Tools: Adobe Illustrator          
+            <div class="image-row">
+             <img src="../assets/Logo.png" class="img3">
+             <img src="../assets/LogoMark.png" class="img3">
+            </div>
+            <p class="image-description"> Logo and Secondary Logo</p>
         </div>
+        <br/>
+        <br/>
              <!--Footer-->
          <footer class="footer">
             <a href="/">
-            <img src="../assets/Logogreen.png" class="greenlogo">
+            <img src="../assets/Logo.png" class="image-footer">
             </a>
             <div class="footerspecial">
                 
@@ -142,13 +199,18 @@
             </p>
             </div>
             <div class="footerspecial2">
-<svg width="35" height="35" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<rect width="96" height="96" fill="url(#pattern0_135_7)"/>
+ <a 
+                href="https://www.instagram.com/designs.by.mill?utm_source=ig_web_button_share_sheet&dlrf=ZDNlZDc0MzIxNw=="
+                target="_blank"
+                rel="noopener noreferrer"
+                >
+                <svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="45" height="45" fill="url(#pattern0_201_419)"/>
 <defs>
-<pattern id="pattern0_135_7" patternContentUnits="objectBoundingBox" width="1" height="1">
-<use xlink:href="#image0_135_7" transform="scale(0.0104167)"/>
+<pattern id="pattern0_201_419" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_201_419" transform="scale(0.01)"/>
 </pattern>
-<image id="image0_135_7" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+<image id="image0_201_419" width="100" height="100" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
 </defs>
 </svg>
 <a 
@@ -156,19 +218,21 @@
                 target="_blank"
                 rel="noopener noreferrer"
                 >
-<svg width="35" height="35" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-<rect width="96" height="96" fill="url(#pattern0_135_8)"/>
+                </a>
+<svg width="45" height="45" viewBox="0 0 45 45" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<rect width="45" height="45" fill="url(#pattern0_201_418)"/>
 <defs>
-<pattern id="pattern0_135_8" patternContentUnits="objectBoundingBox" width="1" height="1">
-<use xlink:href="#image0_135_8" transform="scale(0.0104167)"/>
+<pattern id="pattern0_201_418" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_201_418" transform="scale(0.01)"/>
 </pattern>
-<image id="image0_135_8" width="96" height="96" preserveAspectRatio="none" xlink:href="data:image/png;base64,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"/>
+<image id="image0_201_418" width="100" height="100" preserveAspectRatio="none" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGQAAABkCAYAAABw4pVUAAAACXBIWXMAAAsTAAALEwEAmpwYAAAEGUlEQVR4nO2dT6hUVRzHjylFQuCyiCITWqi0qUXQojQJhDaC7syFCxEXQSFJq+v8fncsF09QjOfvXP8s35zfmIoLoUVIUErgppSIIhB3Fe1CErIb53l1hmHmzp1r7845M98P/JbnvN85n3fm/HnzzjEGAAAAAAAAAAAAAIA54/yZ5GW1tMcJH3SWDs1FCB9U4ffV8noTCmp5qwpdV8v5nMe1jrS2TE1EkiRPqKVPA+iIPJRwQv+qUNv3TeNCIINHh1C7YRm8dfm3YdoNt2GG75tGP74wZ3CVuNaIjKXF5KUAGptHEiu/+vJL2wAamscQLqPdKy7Er7/LE6G7KnxjLsLS3VIhlg6tvBDhw6VJCN8yc4ITvjWmLw43kQSEFEBIYEBIYEBIYMyMkC8kfc5J+oFaPuMsqRM6oTbdoaqrTUTMhJDieP7v4WXpe3+MbyIheiEqrQPlexjOneWfdWHhaRMBUQtRTZ5U4T/HCVEf0jpgIiBqIR2bvlFJhl0+vr5gIiBqIV3hdycQ8pWJgKiFLNkjr1QV4ixnJgKiFuJ5cCA3Xkg347dNBMQvJKPXVOivMaPjcxMJ0QvxdLP2q2rp6yHzxh1nW/vzPF9lImEmhDxEF9Pn/UTfldZ2XWxvjEnETAqZBRyEhAWEBAaEBEbUQvyk3ZV0V6WwtGlcHg8WBOPr6mStN4eVvyzJWr/i6whvU0s7u6da7/jN69wIuZoka8rKTdoQtfxDtbro0sMyF88l69TyRyr0nQr9M+Jn/6pCn1w5fvypCn0BIXWF+NGilv+omoMK/7gkvMGUACE1hWhG++p8F9kJ3V46yy+YEUBIDSEq/JMK35tUxqNcLH1pRgAhdYT8L5HuMEOAkGkJGfH3GQiZ2gjh+yrJi2YACHlcIUI31fIxH37CnqSsE9prBoCQmkL8CssJfdh/ouy/2aJClyeQedIMACH1R8gxM4RLp48+4yz/Vk0IfzNYHkLqCbmvJ5NnR9Yj/FlFIb8MloWQWvsQumlK6Fp6r2I9vw+WhZA6O/WSjZ2neyp9veIIuTdYFkIe83BxGJ3T7c1V8xosCyF9QEgvCQgpgJA+IKSXBIQUQEgfENJLAkIKIKQPCOklASEFENIHhPSSgJACCOkDQnpJQEgBhPQBIb0kIGQWhPh7TCrf1JbRvnF5qFCnWn20UFaP/7po1bxmSsgs4iAkLCAkMCAkMCAkMCAkMCAkMCAkMMIQgqvGb1S9alyFP15xIbiMn8O6jB/PVfAk0cxjYf6xkgAam4ccztK3pin8cz548ojHPA7Wess0ibN8ZNoN13CDzFSezRNqY6Twoyj6Ip3qZWz+wkrMKbw8ZzT+MVWGX1H4Zd7yPsX/m9gchPPPr2a02688p93/AAAAAAAAAAAAAACYhvkPUC7jUub+m7oAAAAASUVORK5CYII="/>
 </defs>
 </svg>
 </div>
-            <p>
+            <p class="copyright">
                 <i>
-                Copyright © 2026 Millie Estes    
+                Copyright © 2026 Millie Estes  
+                </i>  
             </p>
         </div> 
     </body>
